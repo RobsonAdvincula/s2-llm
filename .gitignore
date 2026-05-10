@@ -1,0 +1,6 @@
+# Algoritmos proprietários — não expor
+REG S2-LLM/
+*.py
+
+# OS
+.DS_Store
